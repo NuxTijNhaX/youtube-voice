@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- Active state: Green/red gradient with sound waves -->
+  <defs>
+    <linearGradient id="activeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00C851;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#007E33;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="12" cy="12" r="10" fill="url(#activeGrad)"/>
+  
+  <!-- Speaker icon -->
+  <path d="M8 9v6h2.5l3.5 3V6l-3.5 3H8z" fill="white"/>
+  
+  <!-- Sound waves -->
+  <path d="M14 10 Q 16 12 14 14" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M16 8 Q 19 12 16 16" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.8"/>
+</svg>
